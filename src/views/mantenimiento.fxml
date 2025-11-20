@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21.0.9" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.MantenimientoController">
+   <children>
+      <AnchorPane layoutX="7.0" layoutY="1.0" prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <Button fx:id="btnVolver" layoutX="223.0" layoutY="322.0" mnemonicParsing="false" onAction="#volver" prefHeight="43.0" prefWidth="154.0" text="Volver" />
+            <ListView fx:id="listViewMantenimiento" layoutX="51.0" layoutY="68.0" prefHeight="227.0" prefWidth="498.0" />
+            <Label layoutX="133.0" layoutY="14.0" prefHeight="43.0" prefWidth="334.0" text="MANTENIMIENTO NECESARIO(-20 ENERGIA)" underline="true">
+               <font>
+                  <Font name="Century" size="14.0" />
+               </font>
+            </Label>
+            <Label layoutX="129.0" layoutY="153.0" prefHeight="58.0" prefWidth="342.0" text="Hola profe intente, pero no llegue a cargar la lista :(" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
